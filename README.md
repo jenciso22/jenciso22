@@ -1,74 +1,89 @@
-<h1 align="left">Hey there, I'm William 👋</h1>
-<p align="left">🧪 Automation QA Engineer | ⚙️ Playwright & API Testing | 🤖 AI Enthusiast</p>
+<h1 align="left">Hi, I'm William 👋</h1>
+
+<p align="left">
+  <b>Software Engineer | AI Automation | QA | SDET</b><br>
+  9+ years building quality into web, mobile, API and backend systems · Zapopan, Jalisco, Mexico (UTC−6)
+</p>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/wennciso"><img src="https://img.shields.io/badge/LinkedIn-wennciso-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:josenciso2295@gmail.com"><img src="https://img.shields.io/badge/Email-josenciso2295%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20·%20Hybrid%20·%20Contractor-2a5d3c?style=flat" alt="Open to work">
+</p>
+
+---
 
 ## 🧑‍💻 About Me
 
-- 🌟 I really enjoy everything related to **automation**, **technology**, and **testing**.
-- 🧠 Constantly learning — especially in **AI**, **Playwright**, and **performance testing**.
-- 🔧 I strive to become better every day — technically and personally.
-- 🤝 I love working in **teams** and sharing **knowledge**.
+- 🧪 **SDET at Paylocity**: end-to-end and API test automation with **Playwright + TypeScript**, integrated into CI/CD
+- 🏗️ I design automation frameworks with **Page Object Model**, reusable fixtures and API helpers
+- 🤖 I apply **AI automation** (Claude Code, agent skills, subagents) to speed up development and testing
+- 🧭 Former **QA Lead**, ISTQB-certified, with a **Master's in Computer Science**
+- 🤝 I enjoy mentoring, sharing knowledge and improving how teams deliver quality
 
+---
 
-## 🛠️ Technologies
+## 🛠️ Tech Stack
 
+**Test automation**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="TypeScript" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="React" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cypress" height="40" alt="Cypress" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=jest" height="40" alt="Jest" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" alt="Postman" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="Figma" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=jenkins" height="40" alt="jenkins" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gherkin" height="40" alt="gherkin" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgres" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=selenium" height="40" alt="selenium" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress">
+  <img src="https://img.shields.io/badge/TestCafe-36B6E5?style=for-the-badge&logoColor=white" alt="TestCafe">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium">
+  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white" alt="Appium">
+  <img src="https://img.shields.io/badge/Cucumber%20%2F%20BDD-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber">
 </p>
 
-
-## 📈 GitHub Stats
-
+**Languages**
 <p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=jenciso22&theme=radical&show_icons=true" height="150" />  
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=jenciso22&theme=radical" height="150" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
 </p>
 
-
-## ✍️ Dev Quote
-
+**API, data & performance**
 <p align="left">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
+  <img src="https://img.shields.io/badge/AWS%20RDS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS RDS">
+  <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="JMeter">
 </p>
 
-<!-- Proudly designed and personalized with ❤️ by William -->
+**CI/CD, tools & AI**
+<p align="left">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/TeamCity-000000?style=for-the-badge&logo=teamcity&logoColor=white" alt="TeamCity">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
+  <img src="https://img.shields.io/badge/DataDog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="DataDog">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code">
+</p>
 
+---
+
+## 📂 Featured Repositories
+
+| Repository | What it shows |
+|---|---|
+| [Playwright-POM-01](https://github.com/jenciso22/Playwright-POM-01) | Playwright framework with Page Object Model |
+| [AutomationAPI_TODOIST](https://github.com/jenciso22/AutomationAPI_TODOIST) | API test automation against the Todoist API |
+| [nopCommerce-E2E](https://github.com/jenciso22/nopCommerce-E2E) | End-to-end tests for an e-commerce site |
+| [AutomationChallenge-TestCafe-JS](https://github.com/jenciso22/AutomationChallenge-TestCafe-JS) | TestCafe automation challenge in JavaScript |
+
+---
+
+## 🏅 Certifications
+
+- **Anthropic (2026):** Claude Code in Action · Introduction to Agent Skills · Introduction to Subagents · Claude 101
+- **Tricentis (2023–2024):** Automation Specialist Level 1 · Automating API Test Cases · Tosca Fundamentals (AS2)
+- **ISTQB® Certified Tester Foundation Level (CTFL)** – 2019
+- **BDD with SpecFlow Masterclass** – 2023 · **Scrum Fundamentals Certified** – 2018
+
+---
+
+## 🌐 Languages
+
+🇲🇽 Spanish – Native · 🇺🇸 English – Full professional proficiency
