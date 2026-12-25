@@ -2,7 +2,7 @@
 
 <p align="left">
   <b>Software Engineer | AI Automation | QA | SDET</b><br>
-  9+ years building quality into web, mobile, API and backend systems · Zapopan, Jalisco, Mexico (UTC−6)
+  9+ years building quality into web, mobile, API and backend systems · Zapopan, Jalisco, Mexico · CST (UTC−6)
 </p>
 
 <p align="left">
