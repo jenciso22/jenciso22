@@ -68,6 +68,7 @@
 
 | Repository | What it shows |
 |---|---|
+| ⭐ [playwright-typescript-e2e-framework](https://github.com/jenciso22/playwright-typescript-e2e-framework) | Playwright + TypeScript framework with POM, custom fixtures and reusable auth sessions · CI on GitHub Actions with lint, `@smoke` runs on PRs and a [live test report](https://jenciso22.github.io/playwright-typescript-e2e-framework/) · AI test agents (Claude Code) that plan, generate and heal tests |
 | [Playwright-POM-01](https://github.com/jenciso22/Playwright-POM-01) | Playwright framework with Page Object Model |
 | [AutomationAPI_TODOIST](https://github.com/jenciso22/AutomationAPI_TODOIST) | API test automation against the Todoist API |
 | [nopCommerce-E2E](https://github.com/jenciso22/nopCommerce-E2E) | End-to-end tests for an e-commerce site |
