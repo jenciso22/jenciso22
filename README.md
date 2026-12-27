@@ -69,6 +69,7 @@
 | Repository | What it shows |
 |---|---|
 | ⭐ [playwright-typescript-e2e-framework](https://github.com/jenciso22/playwright-typescript-e2e-framework) | Playwright + TypeScript framework with POM, custom fixtures and reusable auth sessions · CI on GitHub Actions with lint, `@smoke` runs on PRs and a [live test report](https://jenciso22.github.io/playwright-typescript-e2e-framework/) · AI test agents (Claude Code) that plan, generate and heal tests |
+| ⭐ [playwright-api-testing-framework](https://github.com/jenciso22/playwright-api-testing-framework) | API automation with Playwright + TypeScript against a REST API: typed API clients, strict zod contract validation, faker data factories and fixtures that clean up after themselves · known API bugs documented as `test.fail()` · CI with a [live test report](https://jenciso22.github.io/playwright-api-testing-framework/) |
 
 ---
 
