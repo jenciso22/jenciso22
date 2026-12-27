@@ -1,7 +1,7 @@
 <h1 align="left">Hi, I'm William 👋</h1>
 
 <p align="left">
-  <b>Software Engineer | AI Automation | QA | SDET</b><br>
+  <b>SDET | Playwright + TypeScript | API &amp; E2E Automation | AI-assisted Testing</b><br>
   9+ years building quality into web, mobile, API and backend systems · Zapopan, Jalisco, Mexico · CST (UTC−6)
 </p>
 
@@ -16,7 +16,7 @@
 ## 🧑‍💻 About Me
 
 - 🧪 **SDET at Paylocity**: end-to-end and API test automation with **Playwright + TypeScript**, integrated into CI/CD
-- 🏗️ I design automation frameworks with **Page Object Model**, reusable fixtures and API helpers
+- 🏗️ I design automation frameworks with **Page Object Model**, reusable fixtures and typed API clients: see my [UI](https://github.com/jenciso22/playwright-typescript-e2e-framework) and [API](https://github.com/jenciso22/playwright-api-testing-framework) frameworks below
 - 🤖 I apply **AI automation** (Claude Code, agent skills, subagents) to speed up development and testing
 - 🧭 Former **QA Lead**, ISTQB-certified, with a **Master's in Computer Science**
 - 🤝 I enjoy mentoring, sharing knowledge and improving how teams deliver quality
